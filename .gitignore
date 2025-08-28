@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pyt
+*.pdb
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+*.log
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database files (if using SQLite)
+*.sqlite3
+*.db
+
+# Migrations (if using Alembic or similar)
+migrations/
+
+# Pydantic or FastAPI caches
+*.cache
+
+# Coverage reports
+htmlcov/
+.coverage
+
+# Docker
+*.dockerfile
+docker-compose.override.yml
