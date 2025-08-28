@@ -1,7 +1,5 @@
 from httpx import Client
-from fastapi import HTTPException
 
-from app.models.spy_cat import SpyCat
 from app.config import settings
 
 

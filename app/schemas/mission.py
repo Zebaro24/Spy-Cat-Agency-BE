@@ -1,7 +1,5 @@
-from pydantic import BaseModel, Field
+from pydantic import BaseModel
 from typing import List, Optional
-
-from app.schemas.spy_cat import SpyCatResponse
 
 
 class TargetSchema(BaseModel):
